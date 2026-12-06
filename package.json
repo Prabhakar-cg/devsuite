@@ -5,7 +5,7 @@
   "description": "Manifest of the third-party JS vendored under static/ \u2014 exists ONLY so `npm audit` / Dependabot can see known CVEs (BACKLOG SEC-2). Nothing here is installed or bundled at runtime; the files are served from /static (no build step, Constitution III). Keep versions in sync with scripts/versions.json.",
   "license": "UNLICENSED",
   "dependencies": {
-    "dompurify": "3.4.18",
+    "dompurify": "3.5.0",
     "highlight.js": "11.12.0",
     "jszip": "3.10.1",
     "js-yaml": "4.3.2",
